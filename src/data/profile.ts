@@ -17,7 +17,7 @@ export const profile: Profile = {
   bio: "AI 개발해서 창업하기",
   avatarUrl: "/profile.png",
   links: [
-    { id: "github", title: "GitHub", url: "https://github.com/" },
+    { id: "github", title: "GitHub", url: "https://github.com/ai-johnkang" },
     { id: "linkedin", title: "LinkedIn", url: "https://www.linkedin.com/" },
     { id: "blog", title: "Blog", url: "https://example.com/" },
   ],
