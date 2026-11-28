@@ -1,5 +1,5 @@
 import ProfileHeader from "@/components/ProfileHeader";
-import LinkCard from "@/components/LinkCard";
+import LinkList from "@/components/LinkList";
 import { profile } from "@/data/profile";
 
 // 메인 페이지: 따뜻한 그라데이션 배경 위에 프로필 + 글래스 링크 카드
@@ -24,13 +24,7 @@ export default function Home() {
         />
 
         <nav aria-label="링크 목록" className="mt-12 w-full">
-          <ul className="flex flex-col gap-4">
-            {profile.links.map((link) => (
-              <li key={link.id}>
-                <LinkCard link={link} />
-              </li>
-            ))}
-          </ul>
+          <LinkList links={profile.links} />
         </nav>
       </div>
     </main>
